@@ -1,0 +1,2 @@
+# DebateAI
+AI debate partner
